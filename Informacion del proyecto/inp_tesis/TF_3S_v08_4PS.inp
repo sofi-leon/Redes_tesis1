@@ -1,0 +1,258 @@
+[TITLE]
+
+
+[JUNCTIONS]
+;ID              	Elev        	Demand      	Pattern         
+ N2              	8           	5           	Patronurbano    	;
+ N3              	8           	4           	Patronurbano    	;
+ N4              	5           	3           	Patronurbano    	;
+ N5              	8           	4           	Patronurbano    	;
+ N6              	4           	3           	Patronurbano    	;
+ N7              	2           	8           	Patronurbano    	;
+ N8              	5           	7           	Patronurbano    	;
+ N9              	6           	10          	Patronurbano    	;
+ N10             	2           	9           	Patronurbano    	;
+ N11             	7           	5           	Patronurbano    	;
+ N12             	7           	10          	Patronurbano    	;
+ N13             	5           	5           	Patronurbano    	;
+ N14             	4           	2           	Patronurbano    	;
+ N16             	3           	15          	Patronurbano    	;
+ PS2             	4           	-1          	                	;
+ PS3             	0           	-1          	                	;
+ PS4             	7           	-1          	                	;
+
+[RESERVOIRS]
+;ID              	Head        	Pattern         
+ PS1             	23          	                	;
+
+[TANKS]
+;ID              	Elevation   	InitLevel   	MinLevel    	MaxLevel    	Diameter    	MinVol      	VolCurve
+
+[PIPES]
+;ID              	Node1           	Node2           	Length      	Diameter    	Roughness   	MinorLoss   	Status
+ 1               	N2              	N3              	200         	200         	0.1         	0           	Open  	;
+ 2               	N3              	N4              	150         	150         	0.1         	0           	Open  	;
+ 3               	N4              	N5              	150         	150         	0.1         	0           	Open  	;
+ 4               	N5              	N2              	200         	250         	0.1         	0           	Open  	;
+ 5               	N6              	N7              	200         	150         	0.1         	0           	Open  	;
+ 6               	N8              	N9              	400         	100         	0.1         	0           	Open  	;
+ 7               	N7              	N8              	300         	100         	0.1         	0           	Open  	;
+ 8               	N9              	N6              	300         	100         	0.1         	0           	Open  	;
+ 9               	N9              	N5              	250         	100         	0.1         	0           	Open  	;
+ 10              	N8              	N10             	300         	100         	0.1         	0           	Open  	;
+ 11              	N11             	N12             	300         	100         	0.1         	0           	Open  	;
+ 12              	N10             	PS2             	125         	100         	0.1         	0           	Open  	;
+ 13              	N12             	N8              	300         	100         	0.1         	0           	Open  	;
+ 14              	N12             	N5              	250         	150         	0.1         	0           	Open  	;
+ 15              	N9              	N13             	250         	100         	0.1         	0           	Open  	;
+ 16              	N6              	N14             	100         	150         	0.1         	0           	Open  	;
+ 17              	N4              	N13             	98          	200         	0.1         	0           	Open  	;
+ 20              	N3              	N16             	400         	150         	0.1         	0           	Open  	;
+ 21              	PS1             	N2              	1500        	300         	0.1         	0           	Open  	;
+ 22              	PS2             	N11             	125         	100         	0.1         	0           	Open  	;
+ 23              	N13             	N14             	52          	150         	0.1         	0           	Open  	;
+ 24              	N13             	PS3             	100         	100         	0.1         	0           	Open  	;
+ 18              	N16             	PS4             	500         	100         	0.1         	0           	Open  	;
+ 19              	PS4             	N4              	300         	100         	0.1         	0           	Open  	;
+
+[PUMPS]
+;ID              	Node1           	Node2           	Parameters
+
+[VALVES]
+;ID              	Node1           	Node2           	Diameter    	Type	Setting     	MinorLoss   
+
+[TAGS]
+
+[DEMANDS]
+;Junction        	Demand      	Pattern         	Category
+
+[STATUS]
+;ID              	Status/Setting
+
+[PATTERNS]
+;ID              	Multipliers
+;Patron demanda Tesis Christian
+ P5              	0.15        	0.15        	0.15        	0.3         	0.3         	0.3         
+ P5              	1.05        	1.05        	1.05        	0.6         	0.6         	0.6         
+ P5              	1.5         	1.5         	1.35        	1.35        	0.45        	0.45        
+ P5              	1.2         	1.2         	0.9         	0.9         	0.75        	0.75        
+;Patron urbano (España)
+ Patronurbano    	.3          	.1          	.1          	.1          	.1          	.2          
+ Patronurbano    	.3          	1.1         	1.5         	1.7         	1.5         	1.6         
+ Patronurbano    	1.4         	1.4         	1.6         	1.3         	1.1         	1           
+ Patronurbano    	1           	1.1         	1.3         	1.9         	1.3         	.9          
+
+[CURVES]
+;ID              	X-Value     	Y-Value
+;PUMP: PUMP: PUMP: PUMP: PUMP: BOMBA:         EN 733 65-250 / 3450 rpm
+ 65-250          	20          	165         
+ 65-250          	47          	140         
+ 65-250          	68          	85          
+;PUMP: PUMP: PUMP: PUMP: PUMP: RENDIMIENTO:         Curva de rendimientos (EN 733 65-250 / 3450 rpm)
+ R65-250         	20          	60          
+ R65-250         	30          	70          
+ R65-250         	40          	75          
+ R65-250         	47          	76          
+ R65-250         	50          	75.25       
+ R65-250         	55          	73.5        
+ R65-250         	60          	71.5        
+ R65-250         	68          	60          
+
+[CONTROLS]
+
+
+
+
+
+
+
+
+[RULES]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[ENERGY]
+ Global Efficiency  	75
+ Global Price       	0.134
+ Demand Charge      	0.5125
+
+[EMITTERS]
+;Junction        	Coefficient
+
+[QUALITY]
+;Node            	InitQual
+
+[SOURCES]
+;Node            	Type        	Quality     	Pattern
+
+[REACTIONS]
+;Type     	Pipe/Tank       	Coefficient
+
+
+[REACTIONS]
+ Order Bulk            	1
+ Order Tank            	1
+ Order Wall            	1
+ Global Bulk           	0
+ Global Wall           	0
+ Limiting Potential    	0
+ Roughness Correlation 	0
+
+[MIXING]
+;Tank            	Model
+
+[TIMES]
+ Duration           	23:00 
+ Hydraulic Timestep 	1:00 
+ Quality Timestep   	1:00 
+ Pattern Timestep   	1:00 
+ Pattern Start      	0:00 
+ Report Timestep    	1:00 
+ Report Start       	0:00 
+ Start ClockTime    	12 am
+ Statistic          	NONE
+
+[REPORT]
+ Status             	No
+ Summary            	No
+ Page               	0
+
+[OPTIONS]
+ Units              	LPS
+ Headloss           	D-W
+ Specific Gravity   	1
+ Viscosity          	1
+ Trials             	100
+ Accuracy           	0.00001
+ CHECKFREQ          	2
+ MAXCHECK           	10
+ DAMPLIMIT          	0
+ Unbalanced         	Continue 10
+ Pattern            	Patronurbano
+ Demand Multiplier  	1
+ Emitter Exponent   	0.5
+ Quality            	NONE mg/L
+ Diffusivity        	1
+ Tolerance          	0.01
+
+[COORDINATES]
+;Node            	X-Coord         	Y-Coord
+ N2              	2667.03         	2810.79         
+ N3              	3174.56         	3170.29         
+ N4              	3449.47         	2709.29         
+ N5              	2903.88         	2468.21         
+ N6              	3432.55         	1736.53         
+ N7              	2265.24         	1461.62         
+ N8              	2282.16         	2167.93         
+ N9              	3314.13         	2070.65         
+ N10             	1943.81         	1859.18         
+ N11             	1736.57         	2311.73         
+ N12             	2129.90         	2565.49         
+ N13             	3758.22         	2193.30         
+ N14             	3656.71         	2024.13         
+ N16             	3572.12         	3314.09         
+ PS2             	1812.69         	2028.36         
+ PS3             	4089.39         	2078.67         
+ PS4             	3711.69         	3225.28         
+ PS1             	2099.00         	3071.00         
+
+[VERTICES]
+;Link            	X-Coord         	Y-Coord
+ 1               	2920.80         	3013.81         
+ 2               	3259.15         	2941.91         
+ 2               	3364.88         	2802.34         
+ 3               	3390.26         	2447.07         
+ 3               	3187.25         	2459.75         
+ 3               	3094.20         	2502.05         
+ 3               	3060.37         	2438.61         
+ 6               	2641.66         	2070.65         
+ 6               	2971.55         	2070.65         
+ 7               	2138.36         	1635.02         
+ 7               	2206.03         	1956.46         
+ 8               	3394.49         	1888.79         
+ 8               	3445.24         	1795.74         
+ 8               	3438.90         	1766.13         
+ 9               	3284.52         	2197.53         
+ 9               	3094.20         	2256.74         
+ 9               	2878.50         	2214.45         
+ 10              	2151.05         	2189.07         
+ 10              	2091.83         	1973.37         
+ 10              	2017.82         	1916.28         
+ 11              	1880.36         	2358.25         
+ 11              	2011.48         	2468.21         
+ 13              	2193.34         	2459.75         
+ 13              	2366.75         	2392.08         
+ 14              	2409.04         	2527.43         
+ 15              	3373.34         	2341.33         
+ 15              	3426.21         	2326.53         
+ 15              	3479.08         	2311.73         
+ 15              	3639.79         	2248.29         
+ 16              	3500.22         	1744.99         
+ 17              	3572.12         	2645.85         
+ 17              	3648.25         	2645.85         
+ 17              	3724.38         	2645.85         
+ 17              	3741.30         	2451.30         
+ 17              	3808.97         	2387.86         
+ 22              	1622.37         	2260.97         
+
+[LABELS]
+;X-Coord           Y-Coord          Label & Anchor Node
+
+[BACKDROP]
+ DIMENSIONS     	911.10          	746.85          	4384.90         	3610.15         
+ UNITS          	None
+ FILE           	
+ OFFSET         	0.00            	0.00            
+
+[END]
